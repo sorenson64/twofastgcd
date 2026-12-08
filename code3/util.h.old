@@ -1,0 +1,120 @@
+#ifndef UTIL
+#define UTIL
+
+//inline void mul(ZZ& X, long b, const ZZ& Y) // computes X=b*Y
+//{
+//  _ntl_zsmul(Y.rep,b,&X.rep);
+//}
+
+long double ratio(const ZZ &x, const ZZ &y)
+// returns an approximation of x/y, signs ignored
+{
+  long xlen = x.size();
+  long ylen = y.size();
+  long double xd = digit(x,xlen)*double(NTL_RADIX)+digit(x,xlen-1);
+  long double yd = digit(y,ylen)*double(NTL_RADIX)+digit(y,ylen-1);
+  long double r=xd/yd;
+  if(xlen==ylen) return r;
+  if(xlen==ylen+1) return r*NTL_RADIX;
+  if(xlen+1==ylen) return r/NTL_RADIX;
+  if(xlen>ylen) return xd; else return yd;
+}
+
+unsigned long extractbits(const ZZ &x, int low, int high)
+// returns the bits in positions low to high (inclusive) in a long value.
+// assumes high<=low+30 for 32-bit longs
+{
+  int lowdigitpos = low/NTL_NBITS;
+  int lowoffset = low%NTL_NBITS;
+  int highdigitpos = high/NTL_NBITS;
+  int highoffset = high%NTL_NBITS;
+  // check for invalid input:
+  if(highdigitpos<lowdigitpos || highdigitpos>lowdigitpos+1) return 0;
+  unsigned long result;
+
+  // case 1: low & high digitpos are equal
+  if(lowdigitpos==highdigitpos)
+  {
+    result=digit(x,lowdigitpos);
+    result >>= lowoffset;
+    result &= (1ul<<(high-low+1))-1;
+  }
+  else // they differ by one
+  {
+    result=digit(x,lowdigitpos);
+    result >>= lowoffset;
+    result += ((unsigned long)digit(x,highdigitpos))<<(NTL_NBITS-lowoffset);
+    result &= (1ul<<(high-low+1))-1;
+  }
+  return result;
+}
+
+void binaryprint(unsigned long x)
+{
+  for(int i=31; i>=0; i--)
+    cout << ( (x & (1ul<<i)) >> i );
+  cout << endl;
+}
+
+long Jacobi(long a,long n)
+{
+  long t=1,nmod8;
+  long tmp;
+  if(a<0) { a=-a; if(n%4==3) t=-t; }
+  while(a!=0)
+  {
+    nmod8=(n%8);
+    while(a%2==0)
+      { a>>=1; if(nmod8==3 || nmod8==5) t=-t; }
+    tmp=a; a=n; n=tmp; // swap(a,n);
+    if(a%4==3 && n%4==3) t=-t;
+    a = a%n;
+  }
+  if(n==1) return t; else return 0;
+}
+
+inline long Jacobi(const ZZ& a,long n)
+  { return Jacobi( a%n, n ); }
+
+inline long Jacobi(long a, const ZZ& n)
+{
+  long t=1,nmod8;
+  nmod8=(digit(n,0)&7); //n%8;
+  if(a<0) { a=-a; if(nmod8%4==3) t=-t; }
+  while(a%2==0)
+    { a>>=1; if(nmod8==3 || nmod8==5) t=-t; }
+  if(a%4==3 && nmod8%4==3) t=-t;
+  t=t*Jacobi(n,a);
+  return t;
+}
+long Jacobi(long a, const ZZ& n, long nmoda)
+{
+  long t=1,nmod8;
+  int even=0;
+  nmod8=(digit(n,0)&7); //n%8;
+  if(a<0) { a=-a; if(nmod8%4==3) t=-t; }
+  while(a%2==0)
+    { a>>=1; even=1; if(nmod8==3 || nmod8==5) t=-t; }
+  if(a%4==3 && nmod8%4==3) t=-t;
+  if(even)
+    t=t*Jacobi(nmoda%a,a);
+  else
+    t=t*Jacobi(nmoda,a);
+  return t;
+}
+
+void longlong2ZZ(ZZ & x, long long y)
+{
+  const int numbits=21;
+  const long mask = (1ul << numbits) -1;
+  int ysign=1;
+  if(y<0) {ysign=-1; y=-y; }
+  long ylow=y&mask;
+  y >>= numbits;
+  long ymiddle=y&mask;
+  long yhigh=y>>numbits;
+  x=yhigh; x<<=numbits; x+=ymiddle; x<<=numbits; x+=ylow;
+  if(ysign==-1) negate(x,x);
+}
+
+#endif

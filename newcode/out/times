@@ -1,0 +1,44 @@
+Binary:
+
+Digits: 25 Avg. time: 0.0085 Avg. iters: 118.6  
+Digits: 50 Avg. time: 0.0182 Avg. iters: 231
+Digits: 100 Avg. time: 0.0472 Avg. iters: 461.8
+Digits: 250 Avg. time: 0.198 Avg. iters: 1169.4
+Digits: 500 Avg. time: 0.649 Avg. iters: 2345
+Digits: 1000 Avg. time: 2.318 Avg. iters: 4685.8
+
+Euclid: 
+
+Digits: 25 Avg. time: 0.011 Avg. iters: 56.4
+Digits: 50 Avg. time: 0.0246 Avg. iters: 95.6
+Digits: 100 Avg. time: 0.0738 Avg. iters: 196.6
+Digits: 250 Avg. time: 0.3495 Avg. iters: 479.8
+Digits: 500 Avg. time: 1.241 Avg. iters: 949.4
+Digits: 1000 Avg. time: 4.814 Avg. iters: 1932.8
+
+K-ary:
+
+Digits: 25 Avg. time: 0.01565 Avg. iters: 46.2  K=2^5
+Digits: 50 Avg. time: 0.0308 Avg. iters: 89.8   K=2^5
+Digits: 100 Avg. time: 0.073 Avg. iters: 162.2  K=2^6
+Digits: 250 Avg. time: 0.263 Avg. iters: 328.8  K=2^8
+Digits: 500 Avg. time: 0.828 Avg. iters: 579.8  K=2^10
+Digits: 1000 Avg. time: 2.754 Avg. iters: 1059  K=2^11
+
+Brent's LS Binary:
+
+Digits: 25 Avg. time: 0.0079 Avg. iters: 79
+Digits: 50 Avg. time: 0.0186 Avg. iters: 146.4
+Digits: 100 Avg. time: 0.0516 Avg. iters: 293.4
+Digits: 250 Avg. time: 0.215 Avg. iters: 724.8
+Digits: 500 Avg. time: 0.714 Avg. iters: 1442
+Digits: 1000 Avg. time: 2.636 Avg. iters: 2892.4
+
+LSBGCD
+
+Digits: 25 Avg. time: 0.0088 Avg. iters: 58.8
+Digits: 50 Avg. time: 0.0188 Avg. iters: 109
+Digits: 100 Avg. time: 0.0494 Avg. iters: 219
+Digits: 250 Avg. time: 0.217 Avg. iters: 548
+Digits: 500 Avg. time: 0.714 Avg. iters: 1092.6
+Digits: 1000 Avg. time: 2.628 Avg. iters: 2187.4

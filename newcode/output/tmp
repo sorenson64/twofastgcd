@@ -1,0 +1,6 @@
+Digits: 25 Avg. time: 0.0195 Avg. iters: 240
+Digits: 50 Avg. time: 0.0462 Avg. iters: 486.4
+Digits: 100 Avg. time: 0.124 Avg. iters: 970.6
+Digits: 250 Avg. time: 0.558 Avg. iters: 2438.2
+Digits: 500 Avg. time: 1.917 Avg. iters: 4819
+Digits: 1000 Avg. time: 6.986 Avg. iters: 9531

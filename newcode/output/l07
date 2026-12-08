@@ -1,0 +1,36 @@
+ GCD = + 2; 0.44 18
+ GCD = + 2; 0.88 17
+ GCD = + 1; 1.32 18
+ GCD = + 1; 1.7 17
+ GCD = + 1; 2.08 19
+Digits: 25 Avg. time: 0.0104 Avg. iters: 17.8
+ GCD = + 35; 0.39 35
+ GCD = + 2; 0.83 32
+ GCD = + 1; 1.16 35
+ GCD = + 1; 1.54 36
+ GCD = + 1; 1.93 34
+Digits: 50 Avg. time: 0.0193 Avg. iters: 34.4
+ GCD = + 4; 0.5 68
+ GCD = + 2; 1 70
+ GCD = + 1; 1.44 73
+ GCD = + 1; 1.88 70
+ GCD = + 5; 2.32 75
+Digits: 100 Avg. time: 0.0464 Avg. iters: 71.2
+ GCD = + 2; 0.77 171
+ GCD = + 5; 1.6 173
+ GCD = + 1; 2.37 172
+ GCD = + 2; 3.14 178
+ GCD = + 1; 3.97 177
+Digits: 250 Avg. time: 0.1985 Avg. iters: 174.2
+ GCD = + 4; 1.37 348
+ GCD = + 1; 2.69 353
+ GCD = + 1; 4.01 340
+ GCD = + 3; 5.33 353
+ GCD = + 1; 6.7 353
+Digits: 500 Avg. time: 0.67 Avg. iters: 349.4
+ GCD = + 10; 2.52 685
+ GCD = + 1; 4.99 690
+ GCD = + 1; 7.46 697
+ GCD = + 1; 9.88 694
+ GCD = + 1; 12.35 688
+Digits: 1000 Avg. time: 2.47 Avg. iters: 690.8

@@ -1,0 +1,53 @@
+#include "ep.h"
+#include "primelst.h"
+#include "td.h"
+#include "lsktbl.h"
+
+// LS K-ary table routines
+
+static long gcd(long x,long y)
+{
+	long r;
+	while(y!=0)
+		{ r=x%y; x=y; y=r; }
+	return(x);
+}
+
+static inline long abs(long x)
+	{ return( x>0 ? x : -x ); }
+
+void lstable::exgcd(long u,long v, long& a, long& b, long& g)
+{
+	long c,d,e,f,q,r;
+	long s=sqrt(k)+3;
+	a=1; b=0; c=0; d=1;
+	while(v!=0 && !(abs(a)<=s && abs(b)<=s && abs(u)<=s) )
+	{
+		q=u/v;
+		r=u-q*v; e=a-q*c;  f=b-q*d;
+		u=v; a=c; b=d;
+		v=r; c=e; d=f;
+	}
+	g=u;
+	if(v==0) {cout << "Error in findab - v is zero.\n"; char c; cin>>c; }
+}
+
+void lstable::findab(unsigned long u, unsigned long v, int& a, int& b)
+{
+	if(u%2==1) u++;
+
+	long g=gcd(u,v);
+	if(g!=1)
+	{
+		v++;
+		if((g=gcd(u,v))!=1) { v-=2; g=gcd(u,v); }
+	}
+	u=u/g; v=v/g;
+
+	long c,A,B;
+	exgcd(u,v,A,B,c);
+	a=abs(A); b=abs(B);
+
+	if(a>maxab) maxab=a;
+	if(b>maxab) maxab=b;
+}

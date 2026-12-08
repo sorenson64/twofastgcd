@@ -1,0 +1,153 @@
+bin: Digits: 25 Avg. time: 0.0082 Avg. iters: 118.6
+bin: Digits: 50 Avg. time: 0.0187 Avg. iters: 231
+bin: Digits: 100 Avg. time: 0.0482 Avg. iters: 461.8
+bin: Digits: 250 Avg. time: 0.1985 Avg. iters: 1169.4
+bin: Digits: 500 Avg. time: 0.664 Avg. iters: 2345
+bin: Digits: 1000 Avg. time: 2.33 Avg. iters: 4685.8
+
+euc: Digits: 25 Avg. time: 0.0118 Avg. iters: 56.4
+euc: Digits: 50 Avg. time: 0.0258 Avg. iters: 95.6
+euc: Digits: 100 Avg. time: 0.074 Avg. iters: 196.6
+euc: Digits: 250 Avg. time: 0.3485 Avg. iters: 479.8
+euc: Digits: 500 Avg. time: 1.241 Avg. iters: 949.4
+euc: Digits: 1000 Avg. time: 4.78 Avg. iters: 1932.8
+
+k05: Digits: 25 Avg. time: 0.01205 Avg. iters: 46.2
+k05: Digits: 50 Avg. time: 0.028 Avg. iters: 89.8
+k05: Digits: 100 Avg. time: 0.0758 Avg. iters: 184.4
+k05: Digits: 250 Avg. time: 0.33 Avg. iters: 458.6
+k05: Digits: 500 Avg. time: 1.121 Avg. iters: 916.6
+k05: Digits: 1000 Avg. time: 4.132 Avg. iters: 1834.2
+
+k06: Digits: 25 Avg. time: 0.01125 Avg. iters: 39.6
+k06: Digits: 50 Avg. time: 0.0259 Avg. iters: 82.6
+k06: Digits: 100 Avg. time: 0.068 Avg. iters: 162.2
+k06: Digits: 250 Avg. time: 0.2905 Avg. iters: 409.6
+k06: Digits: 500 Avg. time: 0.995 Avg. iters: 798.8
+k06: Digits: 1000 Avg. time: 3.67 Avg. iters: 1619.2
+
+k07: Digits: 25 Avg. time: 0.0107 Avg. iters: 35.8
+k07: Digits: 50 Avg. time: 0.0247 Avg. iters: 72.6
+k07: Digits: 100 Avg. time: 0.0624 Avg. iters: 145.4
+k07: Digits: 250 Avg. time: 0.266 Avg. iters: 355
+k07: Digits: 500 Avg. time: 0.923 Avg. iters: 726.2
+k07: Digits: 1000 Avg. time: 3.462 Avg. iters: 1454.8
+
+k08: Digits: 25 Avg. time: 0.0102 Avg. iters: 34.4
+k08: Digits: 50 Avg. time: 0.0225 Avg. iters: 63.8
+k08: Digits: 100 Avg. time: 0.0574 Avg. iters: 133.2
+k08: Digits: 250 Avg. time: 0.2475 Avg. iters: 328.8
+k08: Digits: 500 Avg. time: 0.841 Avg. iters: 656.2
+k08: Digits: 1000 Avg. time: 3.074 Avg. iters: 1319.8
+
+k09: Digits: 25 Avg. time: 0.01015 Avg. iters: 31.2
+k09: Digits: 50 Avg. time: 0.0215 Avg. iters: 61.6
+k09: Digits: 100 Avg. time: 0.055 Avg. iters: 122.8
+k09: Digits: 250 Avg. time: 0.234 Avg. iters: 303.4
+k09: Digits: 500 Avg. time: 0.796 Avg. iters: 606.4
+k09: Digits: 1000 Avg. time: 2.956 Avg. iters: 1226.4
+
+k10: Digits: 25 Avg. time: 0.0093 Avg. iters: 27
+k10: Digits: 50 Avg. time: 0.021 Avg. iters: 56
+k10: Digits: 100 Avg. time: 0.055 Avg. iters: 114.2
+k10: Digits: 250 Avg. time: 0.2205 Avg. iters: 281.8
+k10: Digits: 500 Avg. time: 0.742 Avg. iters: 579.8
+k10: Digits: 1000 Avg. time: 2.692 Avg. iters: 1132.4
+
+k11: Digits: 25 Avg. time: 0.00965 Avg. iters: 26.4
+k11: Digits: 50 Avg. time: 0.0198 Avg. iters: 49.4
+k11: Digits: 100 Avg. time: 0.0508 Avg. iters: 106.2
+k11: Digits: 250 Avg. time: 0.2115 Avg. iters: 274
+k11: Digits: 500 Avg. time: 0.709 Avg. iters: 541.2
+k11: Digits: 1000 Avg. time: 2.534 Avg. iters: 1059
+
+k12: Digits: 25 Avg. time: 0.0096 Avg. iters: 23.8
+k12: Digits: 50 Avg. time: 0.0197 Avg. iters: 49.6
+k12: Digits: 100 Avg. time: 0.048 Avg. iters: 101.6
+k12: Digits: 250 Avg. time: 0.198 Avg. iters: 247.8
+k12: Digits: 500 Avg. time: 0.669 Avg. iters: 497.8
+k12: Digits: 1000 Avg. time: 2.406 Avg. iters: 1006
+
+k13: Digits: 25 Avg. time: 0.01125 Avg. iters: 24
+k13: Digits: 50 Avg. time: 0.0202 Avg. iters: 48.4
+k13: Digits: 100 Avg. time: 0.0496 Avg. iters: 91.6
+k13: Digits: 250 Avg. time: 0.192 Avg. iters: 241.4
+k13: Digits: 500 Avg. time: 0.638 Avg. iters: 467.6
+k13: Digits: 1000 Avg. time: 2.284 Avg. iters: 945.2
+
+k14: Digits: 25 Avg. time: 0.01215 Avg. iters: 23.6
+k14: Digits: 50 Avg. time: 0.0226 Avg. iters: 44
+k14: Digits: 100 Avg. time: 0.0484 Avg. iters: 92
+k14: Digits: 250 Avg. time: 0.192 Avg. iters: 224.4
+k14: Digits: 500 Avg. time: 0.589 Avg. iters: 449
+k14: Digits: 1000 Avg. time: 2.152 Avg. iters: 885.6
+
+k15: Digits: 25 Avg. time: 0.01215 Avg. iters: 22
+k15: Digits: 50 Avg. time: 0.0231 Avg. iters: 40.6
+k15: Digits: 100 Avg. time: 0.045 Avg. iters: 85.8
+k15: Digits: 250 Avg. time: 0.1735 Avg. iters: 212
+k15: Digits: 500 Avg. time: 0.572 Avg. iters: 427
+k15: Digits: 1000 Avg. time: 1.974 Avg. iters: 850.6
+
+k16: Digits: 25 Avg. time: 0.0165 Avg. iters: 20
+k16: Digits: 50 Avg. time: 0.029 Avg. iters: 42.4
+k16: Digits: 100 Avg. time: 0.0592 Avg. iters: 86
+k16: Digits: 250 Avg. time: 0.2065 Avg. iters: 201.2
+k16: Digits: 500 Avg. time: 0.632 Avg. iters: 405.4
+k16: Digits: 1000 Avg. time: 2.176 Avg. iters: 824.4
+
+l02: Digits: 25 Avg. time: 0.0118 Avg. iters: 41
+l02: Digits: 50 Avg. time: 0.0302 Avg. iters: 84.6
+l02: Digits: 100 Avg. time: 0.0844 Avg. iters: 170
+l02: Digits: 250 Avg. time: 0.3985 Avg. iters: 419.4
+l02: Digits: 500 Avg. time: 1.411 Avg. iters: 845.2
+l02: Digits: 1000 Avg. time: 5.352 Avg. iters: 1699.2
+
+l03: Digits: 25 Avg. time: 0.00995 Avg. iters: 32.2
+l03: Digits: 50 Avg. time: 0.0247 Avg. iters: 65
+l03: Digits: 100 Avg. time: 0.0692 Avg. iters: 131
+l03: Digits: 250 Avg. time: 0.3195 Avg. iters: 322.4
+l03: Digits: 500 Avg. time: 1.137 Avg. iters: 635
+l03: Digits: 1000 Avg. time: 4.31 Avg. iters: 1283.4
+
+l04: Digits: 25 Avg. time: 0.00935 Avg. iters: 27.2
+l04: Digits: 50 Avg. time: 0.0215 Avg. iters: 52.4
+l04: Digits: 100 Avg. time: 0.056 Avg. iters: 102
+l04: Digits: 250 Avg. time: 0.275 Avg. iters: 267.2
+l04: Digits: 500 Avg. time: 0.963 Avg. iters: 527
+l04: Digits: 1000 Avg. time: 3.614 Avg. iters: 1047.8
+
+l05: Digits: 25 Avg. time: 0.0088 Avg. iters: 22.4
+l05: Digits: 50 Avg. time: 0.0187 Avg. iters: 43.6
+l05: Digits: 100 Avg. time: 0.0512 Avg. iters: 87.6
+l05: Digits: 250 Avg. time: 0.2325 Avg. iters: 225.4
+l05: Digits: 500 Avg. time: 0.823 Avg. iters: 445.8
+l05: Digits: 1000 Avg. time: 3.064 Avg. iters: 899.2
+
+l06: Digits: 25 Avg. time: 0.0088 Avg. iters: 19.4
+l06: Digits: 50 Avg. time: 0.0187 Avg. iters: 38.4
+l06: Digits: 100 Avg. time: 0.0474 Avg. iters: 76.8
+l06: Digits: 250 Avg. time: 0.2145 Avg. iters: 196.2
+l06: Digits: 500 Avg. time: 0.748 Avg. iters: 393.8
+l06: Digits: 1000 Avg. time: 2.736 Avg. iters: 783.6
+
+l07: Digits: 25 Avg. time: 0.0104 Avg. iters: 17.8
+l07: Digits: 50 Avg. time: 0.0193 Avg. iters: 34.4
+l07: Digits: 100 Avg. time: 0.0464 Avg. iters: 71.2
+l07: Digits: 250 Avg. time: 0.1985 Avg. iters: 174.2
+l07: Digits: 500 Avg. time: 0.67 Avg. iters: 349.4
+l07: Digits: 1000 Avg. time: 2.47 Avg. iters: 690.8
+
+lr: Digits: 25 Avg. time: 0.0096 Avg. iters: 36.8
+lr: Digits: 50 Avg. time: 0.0231 Avg. iters: 66.8
+lr: Digits: 100 Avg. time: 0.0672 Avg. iters: 135.4
+lr: Digits: 250 Avg. time: 0.305 Avg. iters: 328.4
+lr: Digits: 500 Avg. time: 1.099 Avg. iters: 657
+lr: Digits: 1000 Avg. time: 4.272 Avg. iters: 1351
+
+lsb: Digits: 25 Avg. time: 0.0099 Avg. iters: 59.2
+lsb: Digits: 50 Avg. time: 0.0231 Avg. iters: 110
+lsb: Digits: 100 Avg. time: 0.0596 Avg. iters: 223.2
+lsb: Digits: 250 Avg. time: 0.2555 Avg. iters: 556.2
+lsb: Digits: 500 Avg. time: 0.87 Avg. iters: 1119
+lsb: Digits: 1000 Avg. time: 3.176 Avg. iters: 2230.8

@@ -1,0 +1,2842 @@
+
+Inputs: 1221 2573
+	u=1221 v=2573
+		v mod 8=5 mod 4 =1
+		u=2573 v=1221
+		u%k=13 v%k=5
+		a=3 b=5
+  in Jacobi: 1 407
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+  in Jacobi: 2 3
+  returning -1
+		d=3 t=-1
+		au+bv=4608
+	u=72 v=407
+		v mod 8=7 mod 4 =3
+		u=407 v=9
+		u%k=23 v%k=9
+		a=2 b=2
+  in Jacobi: 2 9
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=832
+	u=13 v=9
+		v mod 8=1 mod 4 =1
+		u=13 v=9
+		u%k=13 v%k=9
+		a=7 b=-3
+  in Jacobi: 7 9
+  in Jacobi: 2 7
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=64
+	u=1 v=9
+		v mod 8=1 mod 4 =1
+		u=9 v=1
+		u%k=9 v%k=1
+		a=7 b=1
+  in Jacobi: 7 1
+  in Jacobi: 1 7
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=64
+	u=1 v=1
+		v mod 8=1 mod 4 =1
+		u=1 v=1
+		u%k=1 v%k=1
+		a=1 b=-1
+  in Jacobi: 1 1
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=0
+Answer: -1
+Correct answer: -1
+Inputs: 2295 737
+	u=2295 v=737
+		v mod 8=1 mod 4 =1
+		u=2295 v=737
+		u%k=55 v%k=33
+		a=3 b=-5
+  in Jacobi: 3 737
+  in Jacobi: 2 3
+  returning -1
+  returning -1
+		d=1 t=-1
+		au+bv=3200
+	u=50 v=737
+		v mod 8=1 mod 4 =1
+		u=737 v=25
+		u%k=33 v%k=25
+		a=7 b=1
+  in Jacobi: 7 25
+  in Jacobi: 4 7
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=5184
+	u=81 v=25
+		v mod 8=1 mod 4 =1
+		u=81 v=25
+		u%k=17 v%k=25
+		a=1 b=7
+  in Jacobi: 1 25
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=256
+	u=4 v=25
+		v mod 8=1 mod 4 =1
+		u=25 v=1
+		u%k=25 v%k=1
+		a=5 b=3
+  in Jacobi: 5 1
+  in Jacobi: 1 5
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=128
+	u=2 v=1
+		v mod 8=1 mod 4 =1
+		u=1 v=1
+		u%k=1 v%k=1
+		a=1 b=-1
+  in Jacobi: 1 1
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=0
+Answer: -1
+Correct answer: -1
+Inputs: 4086 153
+	u=4086 v=153
+		v mod 8=1 mod 4 =1
+		u=2043 v=153
+		u%k=59 v%k=25
+		a=5 b=1
+  in Jacobi: 5 153
+  in Jacobi: 3 5
+  returning -1
+  returning -1
+		d=1 t=-1
+		au+bv=10368
+	u=162 v=153
+		v mod 8=1 mod 4 =1
+		u=153 v=81
+		u%k=25 v%k=17
+		a=7 b=1
+  in Jacobi: 7 81
+  in Jacobi: 4 7
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=1152
+	u=18 v=81
+		v mod 8=1 mod 4 =1
+		u=81 v=9
+		u%k=17 v%k=9
+		a=7 b=1
+  in Jacobi: 7 9
+  in Jacobi: 2 7
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=576
+	u=9 v=9
+		v mod 8=1 mod 4 =1
+		u=9 v=9
+		u%k=9 v%k=9
+		a=1 b=-1
+  in Jacobi: 1 9
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=0
+Answer: 0
+Correct answer: 0
+Inputs: 1023 1129
+	u=1023 v=1129
+		v mod 8=1 mod 4 =1
+		u=1129 v=1023
+		u%k=41 v%k=63
+		a=3 b=-5
+  in Jacobi: 1 341
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+  in Jacobi: 1 3
+  returning 1
+		d=3 t=1
+		au+bv=-576
+	u=-9 v=341
+		v mod 8=5 mod 4 =1
+		u=341 v=9
+		u%k=21 v%k=9
+		a=7 b=5
+  in Jacobi: 7 9
+  in Jacobi: 2 7
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=2432
+	u=38 v=9
+		v mod 8=1 mod 4 =1
+		u=19 v=9
+		u%k=19 v%k=9
+		a=1 b=5
+  in Jacobi: 1 9
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=64
+	u=1 v=9
+		v mod 8=1 mod 4 =1
+		u=9 v=1
+		u%k=9 v%k=1
+		a=7 b=1
+  in Jacobi: 7 1
+  in Jacobi: 1 7
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=64
+	u=1 v=1
+		v mod 8=1 mod 4 =1
+		u=1 v=1
+		u%k=1 v%k=1
+		a=1 b=-1
+  in Jacobi: 1 1
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=0
+Answer: 1
+Correct answer: 1
+Inputs: 2084 2835
+	u=2084 v=2835
+		v mod 8=3 mod 4 =3
+		u=2835 v=521
+		u%k=19 v%k=9
+		a=1 b=5
+  in Jacobi: 1 521
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=5440
+	u=85 v=521
+		v mod 8=1 mod 4 =1
+		u=521 v=85
+		u%k=9 v%k=21
+		a=7 b=-3
+  in Jacobi: 7 85
+  in Jacobi: 1 7
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=3392
+	u=53 v=85
+		v mod 8=5 mod 4 =1
+		u=85 v=53
+		u%k=21 v%k=53
+		a=2 b=-2
+  in Jacobi: 2 53
+  in Jacobi: 0 1
+  returning 1
+  returning -1
+		d=1 t=-1
+		au+bv=64
+	u=1 v=53
+		v mod 8=5 mod 4 =1
+		u=53 v=1
+		u%k=53 v%k=1
+		a=6 b=2
+  in Jacobi: 6 1
+  in Jacobi: 1 3
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=320
+	u=5 v=1
+		v mod 8=1 mod 4 =1
+		u=5 v=1
+		u%k=5 v%k=1
+		a=1 b=-5
+  in Jacobi: 1 1
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=0
+Answer: -1
+Correct answer: -1
+Inputs: 3017 1459
+	u=3017 v=1459
+		v mod 8=3 mod 4 =3
+		u=3017 v=1459
+		u%k=9 v%k=51
+		a=7 b=-5
+  in Jacobi: 7 1459
+  in Jacobi: 3 7
+  returning -1
+  returning 1
+		d=1 t=1
+		au+bv=13824
+	u=216 v=1459
+		v mod 8=3 mod 4 =3
+			flip2!
+			flip3!
+		u=1459 v=27
+		u%k=51 v%k=27
+		a=7 b=1
+  in Jacobi: 7 27
+  in Jacobi: 6 7
+  returning -1
+  returning 1
+		d=1 t=1
+		au+bv=10240
+	u=160 v=27
+		v mod 8=3 mod 4 =3
+			flip2!
+		u=27 v=5
+		u%k=27 v%k=5
+		a=2 b=2
+  in Jacobi: 2 5
+  in Jacobi: 0 1
+  returning 1
+  returning -1
+		d=1 t=1
+		au+bv=64
+	u=1 v=5
+		v mod 8=5 mod 4 =1
+		u=5 v=1
+		u%k=5 v%k=1
+		a=1 b=-5
+  in Jacobi: 1 1
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=0
+Answer: 1
+Correct answer: 1
+Inputs: 1161 1947
+	u=1161 v=1947
+		v mod 8=3 mod 4 =3
+		u=1947 v=1161
+		u%k=27 v%k=9
+		a=1 b=-3
+  in Jacobi: 1 1161
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=-1536
+	u=-24 v=1161
+		v mod 8=1 mod 4 =1
+		u=1161 v=3
+		u%k=9 v%k=3
+		a=1 b=-3
+  in Jacobi: 1 3
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=1152
+	u=18 v=3
+		v mod 8=3 mod 4 =3
+			flip2!
+		u=9 v=3
+		u%k=9 v%k=3
+		a=1 b=-3
+  in Jacobi: 1 3
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=0
+Answer: 0
+Correct answer: 0
+Inputs: 2084 1489
+	u=2084 v=1489
+		v mod 8=1 mod 4 =1
+		u=1489 v=521
+		u%k=17 v%k=9
+		a=7 b=1
+  in Jacobi: 7 521
+  in Jacobi: 3 7
+  returning -1
+  returning -1
+		d=1 t=-1
+		au+bv=10944
+	u=171 v=521
+		v mod 8=1 mod 4 =1
+		u=521 v=171
+		u%k=9 v%k=43
+		a=7 b=3
+  in Jacobi: 7 171
+  in Jacobi: 3 7
+  returning -1
+  returning 1
+		d=1 t=-1
+		au+bv=4160
+	u=65 v=171
+		v mod 8=3 mod 4 =3
+		u=171 v=65
+		u%k=43 v%k=1
+		a=3 b=-1
+  in Jacobi: 3 65
+  in Jacobi: 2 3
+  returning -1
+  returning -1
+		d=1 t=1
+		au+bv=448
+	u=7 v=65
+		v mod 8=1 mod 4 =1
+		u=65 v=7
+		u%k=1 v%k=7
+		a=7 b=-1
+  in Jacobi: 1 1
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+  in Jacobi: 2 7
+  returning 1
+		d=7 t=1
+		au+bv=64
+	u=1 v=1
+		v mod 8=1 mod 4 =1
+		u=1 v=1
+		u%k=1 v%k=1
+		a=1 b=-1
+  in Jacobi: 1 1
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=0
+Answer: 1
+Correct answer: 1
+Inputs: 3225 2861
+	u=3225 v=2861
+		v mod 8=5 mod 4 =1
+		u=3225 v=2861
+		u%k=25 v%k=45
+		a=2 b=6
+  in Jacobi: 2 2861
+  in Jacobi: 0 1
+  returning 1
+  returning -1
+		d=1 t=-1
+		au+bv=23616
+	u=369 v=2861
+		v mod 8=5 mod 4 =1
+		u=2861 v=369
+		u%k=45 v%k=49
+		a=1 b=3
+  in Jacobi: 1 369
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=3968
+	u=62 v=369
+		v mod 8=1 mod 4 =1
+		u=369 v=31
+		u%k=49 v%k=31
+		a=4 b=4
+  in Jacobi: 4 31
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=1600
+	u=25 v=31
+		v mod 8=7 mod 4 =3
+		u=31 v=25
+		u%k=31 v%k=25
+		a=7 b=-1
+  in Jacobi: 7 25
+  in Jacobi: 4 7
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=192
+	u=3 v=25
+		v mod 8=1 mod 4 =1
+		u=25 v=3
+		u%k=25 v%k=3
+		a=5 b=1
+  in Jacobi: 5 3
+  in Jacobi: 3 5
+  returning -1
+  returning -1
+		d=1 t=1
+		au+bv=128
+	u=2 v=3
+		v mod 8=3 mod 4 =3
+			flip2!
+		u=3 v=1
+		u%k=3 v%k=1
+		a=1 b=-3
+  in Jacobi: 1 1
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=0
+Answer: -1
+Correct answer: -1
+Inputs: 1570 1367
+	u=1570 v=1367
+		v mod 8=7 mod 4 =3
+		u=1367 v=785
+		u%k=23 v%k=17
+		a=5 b=-3
+  in Jacobi: 1 157
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+  in Jacobi: 2 5
+  returning -1
+		d=5 t=-1
+		au+bv=896
+	u=14 v=157
+		v mod 8=5 mod 4 =1
+			flip2!
+		u=157 v=7
+		u%k=29 v%k=7
+		a=1 b=5
+  in Jacobi: 1 7
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=192
+	u=3 v=7
+		v mod 8=7 mod 4 =3
+			flip3!
+		u=7 v=3
+		u%k=7 v%k=3
+		a=7 b=5
+  in Jacobi: 7 3
+  in Jacobi: 3 7
+  returning -1
+  returning 1
+		d=1 t=-1
+		au+bv=64
+	u=1 v=3
+		v mod 8=3 mod 4 =3
+		u=3 v=1
+		u%k=3 v%k=1
+		a=1 b=-3
+  in Jacobi: 1 1
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=0
+Answer: -1
+Correct answer: -1
+RS Kary (5)	12	4	-3.54229e-19
+Inputs: 2127444 2568761
+	u=2127444 v=2568761
+		v mod 8=1 mod 4 =1
+		u=2568761 v=531861
+		u%k=57 v%k=21
+		a=3 b=1
+  in Jacobi: 1 177287
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+  in Jacobi: 2 3
+  returning -1
+		d=3 t=-1
+		au+bv=2746048
+	u=42907 v=177287
+		v mod 8=7 mod 4 =3
+			flip3!
+		u=177287 v=42907
+		u%k=7 v%k=27
+		a=1 b=-5
+  in Jacobi: 1 42907
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=-37248
+	u=-582 v=42907
+		v mod 8=3 mod 4 =3
+			flip1!
+			flip2!
+			flip3!
+		u=42907 v=291
+		u%k=27 v%k=35
+		a=3 b=5
+  in Jacobi: 1 97
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+  in Jacobi: 1 3
+  returning 1
+		d=3 t=-1
+		au+bv=43392
+	u=678 v=97
+		v mod 8=1 mod 4 =1
+		u=339 v=97
+		u%k=19 v%k=33
+		a=5 b=1
+  in Jacobi: 5 97
+  in Jacobi: 2 5
+  returning -1
+  returning -1
+		d=1 t=1
+		au+bv=1792
+	u=28 v=97
+		v mod 8=1 mod 4 =1
+		u=97 v=7
+		u%k=33 v%k=7
+		a=3 b=-5
+  in Jacobi: 3 7
+  in Jacobi: 1 3
+  returning 1
+  returning -1
+		d=1 t=-1
+		au+bv=256
+	u=4 v=7
+		v mod 8=7 mod 4 =3
+		u=7 v=1
+		u%k=7 v%k=1
+		a=1 b=-7
+  in Jacobi: 1 1
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=0
+Answer: -1
+Correct answer: -1
+Inputs: 10332211 3815301
+	u=10332211 v=3815301
+		v mod 8=5 mod 4 =1
+		u=10332211 v=3815301
+		u%k=51 v%k=5
+		a=3 b=-5
+  in Jacobi: 1 1271767
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+  in Jacobi: 1 3
+  returning 1
+		d=3 t=1
+		au+bv=3973376
+	u=62084 v=1271767
+		v mod 8=7 mod 4 =3
+		u=1271767 v=15521
+		u%k=23 v%k=33
+		a=7 b=-1
+  in Jacobi: 7 15521
+  in Jacobi: 2 7
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=8886848
+	u=138857 v=15521
+		v mod 8=1 mod 4 =1
+		u=138857 v=15521
+		u%k=41 v%k=33
+		a=7 b=1
+  in Jacobi: 7 15521
+  in Jacobi: 2 7
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=987520
+	u=15430 v=15521
+		v mod 8=1 mod 4 =1
+		u=15521 v=7715
+		u%k=33 v%k=35
+		a=3 b=-1
+  in Jacobi: 3 7715
+  in Jacobi: 2 3
+  returning -1
+  returning 1
+		d=1 t=1
+		au+bv=38848
+	u=607 v=7715
+		v mod 8=3 mod 4 =3
+			flip3!
+		u=7715 v=607
+		u%k=35 v%k=31
+		a=1 b=3
+  in Jacobi: 1 607
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=9536
+	u=149 v=607
+		v mod 8=7 mod 4 =3
+		u=607 v=149
+		u%k=31 v%k=21
+		a=2 b=-6
+  in Jacobi: 2 149
+  in Jacobi: 0 1
+  returning 1
+  returning -1
+		d=1 t=1
+		au+bv=320
+	u=5 v=149
+		v mod 8=5 mod 4 =1
+		u=149 v=5
+		u%k=21 v%k=5
+		a=4 b=-4
+  in Jacobi: 4 5
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=576
+	u=9 v=5
+		v mod 8=5 mod 4 =1
+		u=9 v=5
+		u%k=9 v%k=5
+		a=6 b=2
+  in Jacobi: 6 5
+  in Jacobi: 2 3
+  returning -1
+  returning 1
+		d=1 t=1
+		au+bv=64
+	u=1 v=5
+		v mod 8=5 mod 4 =1
+		u=5 v=1
+		u%k=5 v%k=1
+		a=1 b=-5
+  in Jacobi: 1 1
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=0
+Answer: 1
+Correct answer: 1
+Inputs: 3817939 912949
+	u=3817939 v=912949
+		v mod 8=5 mod 4 =1
+		u=3817939 v=912949
+		u%k=19 v%k=53
+		a=5 b=-3
+  in Jacobi: 5 912949
+  in Jacobi: 4 5
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=16350848
+	u=255482 v=912949
+		v mod 8=5 mod 4 =1
+			flip2!
+		u=912949 v=127741
+		u%k=53 v%k=61
+		a=5 b=3
+  in Jacobi: 5 127741
+  in Jacobi: 1 5
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=4947968
+	u=77312 v=127741
+		v mod 8=5 mod 4 =1
+			flip2!
+		u=127741 v=151
+		u%k=61 v%k=23
+		a=6 b=-2
+  in Jacobi: 6 151
+  in Jacobi: 1 3
+  returning 1
+  returning -1
+		d=1 t=-1
+		au+bv=766144
+	u=11971 v=151
+		v mod 8=7 mod 4 =3
+		u=11971 v=151
+		u%k=3 v%k=23
+		a=6 b=2
+  in Jacobi: 6 151
+  in Jacobi: 1 3
+  returning 1
+  returning -1
+		d=1 t=1
+		au+bv=72128
+	u=1127 v=151
+		v mod 8=7 mod 4 =3
+		u=1127 v=151
+		u%k=39 v%k=23
+		a=4 b=-4
+  in Jacobi: 4 151
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=3904
+	u=61 v=151
+		v mod 8=7 mod 4 =3
+		u=151 v=61
+		u%k=23 v%k=61
+		a=2 b=-6
+  in Jacobi: 2 61
+  in Jacobi: 0 1
+  returning 1
+  returning -1
+		d=1 t=-1
+		au+bv=-64
+	u=-1 v=61
+		v mod 8=5 mod 4 =1
+		u=61 v=1
+		u%k=61 v%k=1
+		a=1 b=3
+  in Jacobi: 1 1
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=64
+	u=1 v=1
+		v mod 8=1 mod 4 =1
+		u=1 v=1
+		u%k=1 v%k=1
+		a=1 b=-1
+  in Jacobi: 1 1
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=0
+Answer: -1
+Correct answer: -1
+Inputs: 197860 2236461
+	u=197860 v=2236461
+		v mod 8=5 mod 4 =1
+		u=2236461 v=49465
+		u%k=45 v%k=57
+		a=3 b=1
+  in Jacobi: 3 49465
+  in Jacobi: 1 3
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=6758848
+	u=105607 v=49465
+		v mod 8=1 mod 4 =1
+		u=105607 v=49465
+		u%k=7 v%k=57
+		a=1 b=1
+  in Jacobi: 1 49465
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=155072
+	u=2423 v=49465
+		v mod 8=1 mod 4 =1
+		u=49465 v=2423
+		u%k=57 v%k=55
+		a=4 b=4
+  in Jacobi: 4 2423
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=207552
+	u=3243 v=2423
+		v mod 8=7 mod 4 =3
+		u=3243 v=2423
+		u%k=43 v%k=55
+		a=7 b=5
+  in Jacobi: 7 2423
+  in Jacobi: 1 7
+  returning 1
+  returning -1
+		d=1 t=-1
+		au+bv=34816
+	u=544 v=2423
+		v mod 8=7 mod 4 =3
+		u=2423 v=17
+		u%k=55 v%k=17
+		a=1 b=-7
+  in Jacobi: 1 17
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=2304
+	u=36 v=17
+		v mod 8=1 mod 4 =1
+		u=17 v=9
+		u%k=17 v%k=9
+		a=7 b=1
+  in Jacobi: 7 9
+  in Jacobi: 2 7
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=128
+	u=2 v=9
+		v mod 8=1 mod 4 =1
+		u=9 v=1
+		u%k=9 v%k=1
+		a=7 b=1
+  in Jacobi: 7 1
+  in Jacobi: 1 7
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=64
+	u=1 v=1
+		v mod 8=1 mod 4 =1
+		u=1 v=1
+		u%k=1 v%k=1
+		a=1 b=-1
+  in Jacobi: 1 1
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=0
+Answer: -1
+Correct answer: -1
+Inputs: 9624254 8330411
+	u=9624254 v=8330411
+		v mod 8=3 mod 4 =3
+			flip2!
+			flip3!
+		u=8330411 v=4812127
+		u%k=43 v%k=31
+		a=6 b=2
+  in Jacobi: 6 4812127
+  in Jacobi: 1 3
+  returning 1
+  returning -1
+		d=1 t=-1
+		au+bv=59606720
+	u=931355 v=4812127
+		v mod 8=7 mod 4 =3
+			flip3!
+		u=4812127 v=931355
+		u%k=31 v%k=27
+		a=5 b=-1
+  in Jacobi: 1 186271
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+  in Jacobi: 2 5
+  returning -1
+		d=5 t=-1
+		au+bv=4625856
+	u=72279 v=186271
+		v mod 8=7 mod 4 =3
+			flip3!
+		u=186271 v=72279
+		u%k=31 v%k=23
+		a=1 b=7
+  in Jacobi: 1 72279
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=692224
+	u=10816 v=72279
+		v mod 8=7 mod 4 =3
+		u=72279 v=169
+		u%k=23 v%k=41
+		a=1 b=1
+  in Jacobi: 1 169
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=72448
+	u=1132 v=169
+		v mod 8=1 mod 4 =1
+		u=283 v=169
+		u%k=27 v%k=41
+		a=2 b=-6
+  in Jacobi: 2 169
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=-448
+	u=-7 v=169
+		v mod 8=1 mod 4 =1
+		u=169 v=7
+		u%k=41 v%k=7
+		a=4 b=4
+  in Jacobi: 4 7
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=704
+	u=11 v=7
+		v mod 8=7 mod 4 =3
+		u=11 v=7
+		u%k=11 v%k=7
+		a=2 b=6
+  in Jacobi: 2 7
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=64
+	u=1 v=7
+		v mod 8=7 mod 4 =3
+		u=7 v=1
+		u%k=7 v%k=1
+		a=1 b=-7
+  in Jacobi: 1 1
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=0
+Answer: 1
+Correct answer: 1
+Inputs: 7033515 3657851
+	u=7033515 v=3657851
+		v mod 8=3 mod 4 =3
+		u=7033515 v=3657851
+		u%k=43 v%k=59
+		a=4 b=-4
+  in Jacobi: 4 3657851
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=13502656
+	u=210979 v=3657851
+		v mod 8=3 mod 4 =3
+			flip3!
+		u=3657851 v=210979
+		u%k=59 v%k=35
+		a=7 b=1
+  in Jacobi: 7 210979
+  in Jacobi: 6 7
+  returning -1
+  returning 1
+		d=1 t=-1
+		au+bv=25815936
+	u=403374 v=210979
+		v mod 8=3 mod 4 =3
+			flip2!
+			flip3!
+		u=210979 v=201687
+		u%k=35 v%k=23
+		a=3 b=1
+  in Jacobi: 1 67229
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+  in Jacobi: 1 3
+  returning 1
+		d=3 t=-1
+		au+bv=278208
+	u=4347 v=67229
+		v mod 8=5 mod 4 =1
+		u=67229 v=4347
+		u%k=29 v%k=59
+		a=1 b=-7
+  in Jacobi: 1 4347
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=36800
+	u=575 v=4347
+		v mod 8=3 mod 4 =3
+			flip3!
+		u=4347 v=575
+		u%k=59 v%k=63
+		a=1 b=-5
+  in Jacobi: 1 575
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=1472
+	u=23 v=575
+		v mod 8=7 mod 4 =3
+			flip3!
+		u=575 v=23
+		u%k=63 v%k=23
+		a=5 b=3
+  in Jacobi: 5 23
+  in Jacobi: 3 5
+  returning -1
+  returning -1
+		d=1 t=1
+		au+bv=2944
+	u=46 v=23
+		v mod 8=7 mod 4 =3
+		u=23 v=23
+		u%k=23 v%k=23
+		a=1 b=-1
+  in Jacobi: 1 23
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=0
+Answer: 0
+Correct answer: 0
+Inputs: 88609 13427805
+	u=88609 v=13427805
+		v mod 8=5 mod 4 =1
+		u=13427805 v=88609
+		u%k=29 v%k=33
+		a=1 b=3
+  in Jacobi: 1 88609
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=13693632
+	u=213963 v=88609
+		v mod 8=1 mod 4 =1
+		u=213963 v=88609
+		u%k=11 v%k=33
+		a=3 b=-1
+  in Jacobi: 3 88609
+  in Jacobi: 1 3
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=553280
+	u=8645 v=88609
+		v mod 8=1 mod 4 =1
+		u=88609 v=8645
+		u%k=33 v%k=5
+		a=7 b=5
+  in Jacobi: 1 1235
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+  in Jacobi: 3 7
+  returning -1
+		d=7 t=-1
+		au+bv=94784
+	u=1481 v=1235
+		v mod 8=3 mod 4 =3
+		u=1481 v=1235
+		u%k=9 v%k=19
+		a=5 b=1
+  in Jacobi: 1 247
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+  in Jacobi: 1 5
+  returning 1
+		d=5 t=-1
+		au+bv=1728
+	u=27 v=247
+		v mod 8=7 mod 4 =3
+			flip3!
+		u=247 v=27
+		u%k=55 v%k=27
+		a=3 b=1
+  in Jacobi: 1 9
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+  in Jacobi: 1 3
+  returning 1
+		d=3 t=1
+		au+bv=256
+	u=4 v=9
+		v mod 8=1 mod 4 =1
+		u=9 v=1
+		u%k=9 v%k=1
+		a=7 b=1
+  in Jacobi: 7 1
+  in Jacobi: 1 7
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=64
+	u=1 v=1
+		v mod 8=1 mod 4 =1
+		u=1 v=1
+		u%k=1 v%k=1
+		a=1 b=-1
+  in Jacobi: 1 1
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=0
+Answer: 1
+Correct answer: 1
+Inputs: 6768538 12581779
+	u=6768538 v=12581779
+		v mod 8=3 mod 4 =3
+			flip2!
+		u=12581779 v=3384269
+		u%k=19 v%k=13
+		a=2 b=2
+  in Jacobi: 2 3384269
+  in Jacobi: 0 1
+  returning 1
+  returning -1
+		d=1 t=1
+		au+bv=31932096
+	u=498939 v=3384269
+		v mod 8=5 mod 4 =1
+		u=3384269 v=498939
+		u%k=13 v%k=59
+		a=3 b=-5
+  in Jacobi: 1 166313
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+  in Jacobi: 2 3
+  returning -1
+		d=3 t=-1
+		au+bv=2552704
+	u=39886 v=166313
+		v mod 8=1 mod 4 =1
+		u=166313 v=19943
+		u%k=41 v%k=39
+		a=4 b=4
+  in Jacobi: 4 19943
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=745024
+	u=11641 v=19943
+		v mod 8=7 mod 4 =3
+		u=19943 v=11641
+		u%k=39 v%k=57
+		a=2 b=2
+  in Jacobi: 2 11641
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=63168
+	u=987 v=11641
+		v mod 8=1 mod 4 =1
+		u=11641 v=987
+		u%k=57 v%k=27
+		a=1 b=5
+  in Jacobi: 1 987
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=16576
+	u=259 v=987
+		v mod 8=3 mod 4 =3
+			flip3!
+		u=987 v=259
+		u%k=27 v%k=3
+		a=7 b=1
+  in Jacobi: 1 37
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+  in Jacobi: 0 7
+  returning 0
+		d=7 t=0
+Answer: 0
+Correct answer: 0
+Inputs: 10243492 13171973
+	u=10243492 v=13171973
+		v mod 8=5 mod 4 =1
+		u=13171973 v=2560873
+		u%k=5 v%k=41
+		a=1 b=3
+  in Jacobi: 1 2560873
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=20854592
+	u=325853 v=2560873
+		v mod 8=1 mod 4 =1
+		u=2560873 v=325853
+		u%k=41 v%k=29
+		a=1 b=3
+  in Jacobi: 1 325853
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=3538432
+	u=55288 v=325853
+		v mod 8=5 mod 4 =1
+			flip2!
+		u=325853 v=6911
+		u%k=29 v%k=63
+		a=2 b=-6
+  in Jacobi: 2 6911
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=610240
+	u=9535 v=6911
+		v mod 8=7 mod 4 =3
+		u=9535 v=6911
+		u%k=63 v%k=63
+		a=1 b=-1
+  in Jacobi: 1 6911
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=2624
+	u=41 v=6911
+		v mod 8=7 mod 4 =3
+		u=6911 v=41
+		u%k=63 v%k=41
+		a=5 b=-3
+  in Jacobi: 5 41
+  in Jacobi: 1 5
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=34432
+	u=538 v=41
+		v mod 8=1 mod 4 =1
+		u=269 v=41
+		u%k=13 v%k=41
+		a=1 b=-5
+  in Jacobi: 1 41
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=64
+	u=1 v=41
+		v mod 8=1 mod 4 =1
+		u=41 v=1
+		u%k=41 v%k=1
+		a=3 b=5
+  in Jacobi: 3 1
+  in Jacobi: 1 3
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=128
+	u=2 v=1
+		v mod 8=1 mod 4 =1
+		u=1 v=1
+		u%k=1 v%k=1
+		a=1 b=-1
+  in Jacobi: 1 1
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=0
+Answer: -1
+Correct answer: -1
+Inputs: 1441013 215237
+	u=1441013 v=215237
+		v mod 8=5 mod 4 =1
+		u=1441013 v=215237
+		u%k=53 v%k=5
+		a=4 b=-4
+  in Jacobi: 4 215237
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=4903104
+	u=76611 v=215237
+		v mod 8=5 mod 4 =1
+		u=215237 v=76611
+		u%k=5 v%k=3
+		a=3 b=-5
+  in Jacobi: 1 25537
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+  in Jacobi: 2 3
+  returning -1
+		d=3 t=-1
+		au+bv=87552
+	u=1368 v=25537
+		v mod 8=1 mod 4 =1
+		u=25537 v=171
+		u%k=1 v%k=43
+		a=1 b=-3
+  in Jacobi: 1 171
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=25024
+	u=391 v=171
+		v mod 8=3 mod 4 =3
+		u=391 v=171
+		u%k=7 v%k=43
+		a=3 b=1
+  in Jacobi: 1 57
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+  in Jacobi: 1 3
+  returning 1
+		d=3 t=-1
+		au+bv=448
+	u=7 v=57
+		v mod 8=1 mod 4 =1
+		u=57 v=7
+		u%k=57 v%k=7
+		a=1 b=1
+  in Jacobi: 1 7
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=64
+	u=1 v=7
+		v mod 8=7 mod 4 =3
+		u=7 v=1
+		u%k=7 v%k=1
+		a=1 b=-7
+  in Jacobi: 1 1
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=0
+Answer: -1
+Correct answer: -1
+RS Kary (5)	24	7	0.002
+Inputs: 34958781952 20174575137
+	u=34958781952 v=20174575137
+		v mod 8=1 mod 4 =1
+		u=20174575137 v=68278871
+		u%k=33 v%k=23
+		a=1 b=-7
+  in Jacobi: 1 68278871
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=19696623040
+	u=307759735 v=68278871
+		v mod 8=7 mod 4 =3
+		u=307759735 v=68278871
+		u%k=55 v%k=23
+		a=2 b=-2
+  in Jacobi: 2 68278871
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=478961728
+	u=7483777 v=68278871
+		v mod 8=7 mod 4 =3
+		u=68278871 v=7483777
+		u%k=23 v%k=1
+		a=3 b=-5
+  in Jacobi: 3 7483777
+  in Jacobi: 1 3
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=167417728
+	u=2615902 v=7483777
+		v mod 8=1 mod 4 =1
+		u=7483777 v=1307951
+		u%k=1 v%k=47
+		a=4 b=4
+  in Jacobi: 4 1307951
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=35166912
+	u=549483 v=1307951
+		v mod 8=7 mod 4 =3
+			flip3!
+		u=1307951 v=549483
+		u%k=47 v%k=43
+		a=5 b=-1
+  in Jacobi: 5 549483
+  in Jacobi: 3 5
+  returning -1
+  returning -1
+		d=1 t=1
+		au+bv=5990272
+	u=93598 v=549483
+		v mod 8=3 mod 4 =3
+			flip2!
+			flip3!
+		u=549483 v=46799
+		u%k=43 v%k=15
+		a=7 b=-3
+  in Jacobi: 7 46799
+  in Jacobi: 4 7
+  returning 1
+  returning -1
+		d=1 t=-1
+		au+bv=3705984
+	u=57906 v=46799
+		v mod 8=7 mod 4 =3
+		u=46799 v=28953
+		u%k=15 v%k=25
+		a=5 b=-3
+  in Jacobi: 5 28953
+  in Jacobi: 3 5
+  returning -1
+  returning -1
+		d=1 t=1
+		au+bv=147136
+	u=2299 v=28953
+		v mod 8=1 mod 4 =1
+		u=28953 v=2299
+		u%k=25 v%k=59
+		a=1 b=5
+  in Jacobi: 1 2299
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=40448
+	u=632 v=2299
+		v mod 8=3 mod 4 =3
+			flip2!
+			flip3!
+		u=2299 v=79
+		u%k=59 v%k=15
+		a=3 b=1
+  in Jacobi: 3 79
+  in Jacobi: 1 3
+  returning 1
+  returning -1
+		d=1 t=-1
+		au+bv=6976
+	u=109 v=79
+		v mod 8=7 mod 4 =3
+		u=109 v=79
+		u%k=45 v%k=15
+		a=1 b=-3
+  in Jacobi: 1 79
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=-128
+	u=-2 v=79
+		v mod 8=7 mod 4 =3
+			flip1!
+		u=79 v=1
+		u%k=15 v%k=1
+		a=4 b=4
+  in Jacobi: 4 1
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=320
+	u=5 v=1
+		v mod 8=1 mod 4 =1
+		u=5 v=1
+		u%k=5 v%k=1
+		a=1 b=-5
+  in Jacobi: 1 1
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=0
+Answer: 1
+Correct answer: 1
+Inputs: 7654883537 47879850515
+	u=7654883537 v=47879850515
+		v mod 8=3 mod 4 =3
+		u=47879850515 v=7654883537
+		u%k=19 v%k=17
+		a=2 b=-6
+  in Jacobi: 2 7654883537
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=49830399808
+	u=778599997 v=7654883537
+		v mod 8=1 mod 4 =1
+		u=7654883537 v=778599997
+		u%k=17 v%k=61
+		a=7 b=-3
+  in Jacobi: 1 111228571
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+  in Jacobi: 0 7
+  returning 0
+		d=7 t=0
+Answer: 0
+Correct answer: 0
+Inputs: 15788697182 46398099019
+	u=15788697182 v=46398099019
+		v mod 8=3 mod 4 =3
+			flip2!
+			flip3!
+		u=46398099019 v=7894348591
+		u%k=11 v%k=47
+		a=7 b=-3
+  in Jacobi: 7 7894348591
+  in Jacobi: 3 7
+  returning -1
+  returning 1
+		d=1 t=1
+		au+bv=301103647360
+	u=4704744490 v=7894348591
+		v mod 8=7 mod 4 =3
+		u=7894348591 v=2352372245
+		u%k=47 v%k=21
+		a=5 b=1
+  in Jacobi: 1 470474449
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+  in Jacobi: 1 5
+  returning 1
+		d=5 t=1
+		au+bv=8364823040
+	u=130700360 v=470474449
+		v mod 8=1 mod 4 =1
+		u=470474449 v=16337545
+		u%k=17 v%k=9
+		a=7 b=1
+  in Jacobi: 1 2333935
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+  in Jacobi: 4 7
+  returning 1
+		d=7 t=1
+		au+bv=472808384
+	u=7387631 v=2333935
+		v mod 8=7 mod 4 =3
+		u=7387631 v=2333935
+		u%k=47 v%k=47
+		a=1 b=-1
+  in Jacobi: 1 2333935
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=5053696
+	u=78964 v=2333935
+		v mod 8=7 mod 4 =3
+		u=2333935 v=19741
+		u%k=47 v%k=29
+		a=1 b=5
+  in Jacobi: 1 19741
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=2432640
+	u=38010 v=19741
+		v mod 8=5 mod 4 =1
+			flip2!
+		u=19741 v=19005
+		u%k=29 v%k=61
+		a=2 b=-2
+  in Jacobi: 2 19005
+  in Jacobi: 0 1
+  returning 1
+  returning -1
+		d=1 t=1
+		au+bv=1472
+	u=23 v=19005
+		v mod 8=5 mod 4 =1
+		u=19005 v=23
+		u%k=61 v%k=23
+		a=6 b=-2
+  in Jacobi: 6 23
+  in Jacobi: 2 3
+  returning -1
+  returning 1
+		d=1 t=1
+		au+bv=113984
+	u=1781 v=23
+		v mod 8=7 mod 4 =3
+		u=1781 v=23
+		u%k=53 v%k=23
+		a=7 b=-5
+  in Jacobi: 7 23
+  in Jacobi: 2 7
+  returning 1
+  returning -1
+		d=1 t=-1
+		au+bv=12352
+	u=193 v=23
+		v mod 8=7 mod 4 =3
+		u=193 v=23
+		u%k=1 v%k=23
+		a=5 b=-3
+  in Jacobi: 5 23
+  in Jacobi: 3 5
+  returning -1
+  returning -1
+		d=1 t=1
+		au+bv=896
+	u=14 v=23
+		v mod 8=7 mod 4 =3
+			flip3!
+		u=23 v=7
+		u%k=23 v%k=7
+		a=4 b=-4
+  in Jacobi: 4 7
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=64
+	u=1 v=7
+		v mod 8=7 mod 4 =3
+		u=7 v=1
+		u%k=7 v%k=1
+		a=1 b=-7
+  in Jacobi: 1 1
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=0
+Answer: -1
+Correct answer: -1
+Inputs: 55364457504 52120646069
+	u=55364457504 v=52120646069
+		v mod 8=5 mod 4 =1
+			flip2!
+		u=52120646069 v=1730139297
+		u%k=53 v%k=33
+		a=3 b=1
+  in Jacobi: 1 576713099
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+  in Jacobi: 2 3
+  returning -1
+		d=3 t=1
+		au+bv=52697359168
+	u=823396237 v=576713099
+		v mod 8=3 mod 4 =3
+		u=823396237 v=576713099
+		u%k=13 v%k=11
+		a=1 b=-7
+  in Jacobi: 1 576713099
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=-3213595456
+	u=-50212429 v=576713099
+		v mod 8=3 mod 4 =3
+			flip1!
+		u=576713099 v=50212429
+		u%k=11 v%k=13
+		a=7 b=-1
+  in Jacobi: 7 50212429
+  in Jacobi: 1 7
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=3986779264
+	u=62293426 v=50212429
+		v mod 8=5 mod 4 =1
+			flip2!
+		u=50212429 v=31146713
+		u%k=13 v%k=25
+		a=3 b=1
+  in Jacobi: 3 31146713
+  in Jacobi: 2 3
+  returning -1
+  returning -1
+		d=1 t=-1
+		au+bv=181784000
+	u=2840375 v=31146713
+		v mod 8=1 mod 4 =1
+		u=31146713 v=2840375
+		u%k=25 v%k=55
+		a=4 b=4
+  in Jacobi: 4 2840375
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=135948352
+	u=2124193 v=2840375
+		v mod 8=7 mod 4 =3
+		u=2840375 v=2124193
+		u%k=55 v%k=33
+		a=3 b=-5
+  in Jacobi: 3 2124193
+  in Jacobi: 1 3
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=-2099840
+	u=-32810 v=2124193
+		v mod 8=1 mod 4 =1
+		u=2124193 v=16405
+		u%k=33 v%k=21
+		a=2 b=6
+  in Jacobi: 2 16405
+  in Jacobi: 0 1
+  returning 1
+  returning -1
+		d=1 t=1
+		au+bv=4346816
+	u=67919 v=16405
+		v mod 8=5 mod 4 =1
+		u=67919 v=16405
+		u%k=15 v%k=21
+		a=7 b=-5
+  in Jacobi: 7 16405
+  in Jacobi: 4 7
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=393408
+	u=6147 v=16405
+		v mod 8=5 mod 4 =1
+		u=16405 v=6147
+		u%k=21 v%k=3
+		a=1 b=-7
+  in Jacobi: 1 6147
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=-26624
+	u=-416 v=6147
+		v mod 8=3 mod 4 =3
+			flip1!
+			flip2!
+		u=6147 v=13
+		u%k=3 v%k=13
+		a=4 b=4
+  in Jacobi: 4 13
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=24640
+	u=385 v=13
+		v mod 8=5 mod 4 =1
+		u=385 v=13
+		u%k=1 v%k=13
+		a=1 b=-5
+  in Jacobi: 1 13
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=320
+	u=5 v=13
+		v mod 8=5 mod 4 =1
+		u=13 v=5
+		u%k=13 v%k=5
+		a=3 b=5
+  in Jacobi: 3 5
+  in Jacobi: 2 3
+  returning -1
+  returning -1
+		d=1 t=-1
+		au+bv=64
+	u=1 v=5
+		v mod 8=5 mod 4 =1
+		u=5 v=1
+		u%k=5 v%k=1
+		a=1 b=-5
+  in Jacobi: 1 1
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=0
+Answer: -1
+Correct answer: -1
+Inputs: 3573803407 1267109549
+	u=3573803407 v=1267109549
+		v mod 8=5 mod 4 =1
+		u=3573803407 v=1267109549
+		u%k=15 v%k=45
+		a=3 b=-1
+  in Jacobi: 3 1267109549
+  in Jacobi: 2 3
+  returning -1
+  returning -1
+		d=1 t=-1
+		au+bv=9454300672
+	u=147723448 v=1267109549
+		v mod 8=5 mod 4 =1
+			flip2!
+		u=1267109549 v=18465431
+		u%k=45 v%k=23
+		a=7 b=3
+  in Jacobi: 7 18465431
+  in Jacobi: 5 7
+  returning -1
+  returning 1
+		d=1 t=1
+		au+bv=8925163136
+	u=139455674 v=18465431
+		v mod 8=7 mod 4 =3
+		u=69727837 v=18465431
+		u%k=29 v%k=23
+		a=3 b=-1
+  in Jacobi: 3 18465431
+  in Jacobi: 2 3
+  returning -1
+  returning 1
+		d=1 t=1
+		au+bv=190718080
+	u=2979970 v=18465431
+		v mod 8=7 mod 4 =3
+		u=18465431 v=1489985
+		u%k=23 v%k=1
+		a=3 b=-5
+  in Jacobi: 3 1489985
+  in Jacobi: 2 3
+  returning -1
+  returning -1
+		d=1 t=-1
+		au+bv=47946368
+	u=749162 v=1489985
+		v mod 8=1 mod 4 =1
+		u=1489985 v=374581
+		u%k=1 v%k=53
+		a=2 b=6
+  in Jacobi: 2 374581
+  in Jacobi: 0 1
+  returning 1
+  returning -1
+		d=1 t=1
+		au+bv=5227456
+	u=81679 v=374581
+		v mod 8=5 mod 4 =1
+		u=374581 v=81679
+		u%k=53 v%k=15
+		a=1 b=5
+  in Jacobi: 1 81679
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=782976
+	u=12234 v=81679
+		v mod 8=7 mod 4 =3
+		u=81679 v=6117
+		u%k=15 v%k=37
+		a=2 b=-6
+  in Jacobi: 2 6117
+  in Jacobi: 0 1
+  returning 1
+  returning -1
+		d=1 t=-1
+		au+bv=126656
+	u=1979 v=6117
+		v mod 8=5 mod 4 =1
+		u=6117 v=1979
+		u%k=37 v%k=59
+		a=2 b=2
+  in Jacobi: 2 1979
+  in Jacobi: 0 1
+  returning 1
+  returning -1
+		d=1 t=1
+		au+bv=16192
+	u=253 v=1979
+		v mod 8=3 mod 4 =3
+		u=1979 v=253
+		u%k=59 v%k=61
+		a=3 b=-5
+  in Jacobi: 3 253
+  in Jacobi: 1 3
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=4672
+	u=73 v=253
+		v mod 8=5 mod 4 =1
+		u=253 v=73
+		u%k=61 v%k=9
+		a=3 b=1
+  in Jacobi: 3 73
+  in Jacobi: 1 3
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=832
+	u=13 v=73
+		v mod 8=1 mod 4 =1
+		u=73 v=13
+		u%k=9 v%k=13
+		a=7 b=5
+  in Jacobi: 7 13
+  in Jacobi: 6 7
+  returning -1
+  returning -1
+		d=1 t=-1
+		au+bv=576
+	u=9 v=13
+		v mod 8=5 mod 4 =1
+		u=13 v=9
+		u%k=13 v%k=9
+		a=7 b=-3
+  in Jacobi: 7 9
+  in Jacobi: 2 7
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=64
+	u=1 v=9
+		v mod 8=1 mod 4 =1
+		u=9 v=1
+		u%k=9 v%k=1
+		a=7 b=1
+  in Jacobi: 7 1
+  in Jacobi: 1 7
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=64
+	u=1 v=1
+		v mod 8=1 mod 4 =1
+		u=1 v=1
+		u%k=1 v%k=1
+		a=1 b=-1
+  in Jacobi: 1 1
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=0
+Answer: -1
+Correct answer: -1
+Inputs: 24411094989 21170389339
+	u=24411094989 v=21170389339
+		v mod 8=3 mod 4 =3
+		u=24411094989 v=21170389339
+		u%k=13 v%k=27
+		a=7 b=-1
+  in Jacobi: 7 21170389339
+  in Jacobi: 1 7
+  returning 1
+  returning -1
+		d=1 t=-1
+		au+bv=149707275584
+	u=2339176181 v=21170389339
+		v mod 8=3 mod 4 =3
+		u=21170389339 v=2339176181
+		u%k=27 v%k=53
+		a=4 b=4
+  in Jacobi: 4 2339176181
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=94038262080
+	u=1469347845 v=2339176181
+		v mod 8=5 mod 4 =1
+		u=2339176181 v=1469347845
+		u%k=53 v%k=5
+		a=4 b=-4
+  in Jacobi: 4 1469347845
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=3479313344
+	u=54364271 v=1469347845
+		v mod 8=5 mod 4 =1
+		u=1469347845 v=54364271
+		u%k=5 v%k=47
+		a=6 b=-2
+  in Jacobi: 6 54364271
+  in Jacobi: 2 3
+  returning -1
+  returning 1
+		d=1 t=-1
+		au+bv=8707358528
+	u=136052477 v=54364271
+		v mod 8=7 mod 4 =3
+		u=136052477 v=54364271
+		u%k=61 v%k=47
+		a=7 b=-5
+  in Jacobi: 7 54364271
+  in Jacobi: 3 7
+  returning -1
+  returning 1
+		d=1 t=-1
+		au+bv=680545984
+	u=10633531 v=54364271
+		v mod 8=7 mod 4 =3
+			flip3!
+		u=54364271 v=10633531
+		u%k=47 v%k=59
+		a=2 b=6
+  in Jacobi: 2 10633531
+  in Jacobi: 0 1
+  returning 1
+  returning -1
+		d=1 t=-1
+		au+bv=172529728
+	u=2695777 v=10633531
+		v mod 8=3 mod 4 =3
+		u=10633531 v=2695777
+		u%k=59 v%k=33
+		a=7 b=3
+  in Jacobi: 1 385111
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+  in Jacobi: 6 7
+  returning -1
+		d=7 t=1
+		au+bv=11788864
+	u=184201 v=385111
+		v mod 8=7 mod 4 =3
+		u=385111 v=184201
+		u%k=23 v%k=9
+		a=2 b=2
+  in Jacobi: 2 184201
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=1138624
+	u=17791 v=184201
+		v mod 8=1 mod 4 =1
+		u=184201 v=17791
+		u%k=9 v%k=63
+		a=7 b=-1
+  in Jacobi: 7 17791
+  in Jacobi: 4 7
+  returning 1
+  returning -1
+		d=1 t=-1
+		au+bv=1271616
+	u=19869 v=17791
+		v mod 8=7 mod 4 =3
+		u=19869 v=17791
+		u%k=29 v%k=63
+		a=2 b=-6
+  in Jacobi: 2 17791
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=-67008
+	u=-1047 v=17791
+		v mod 8=7 mod 4 =3
+			flip1!
+			flip3!
+		u=17791 v=1047
+		u%k=63 v%k=23
+		a=5 b=3
+  in Jacobi: 5 1047
+  in Jacobi: 2 5
+  returning -1
+  returning -1
+		d=1 t=1
+		au+bv=92096
+	u=1439 v=1047
+		v mod 8=7 mod 4 =3
+		u=1439 v=1047
+		u%k=31 v%k=23
+		a=1 b=7
+  in Jacobi: 1 1047
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=8768
+	u=137 v=1047
+		v mod 8=7 mod 4 =3
+		u=1047 v=137
+		u%k=23 v%k=9
+		a=2 b=2
+  in Jacobi: 2 137
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=2368
+	u=37 v=137
+		v mod 8=1 mod 4 =1
+		u=137 v=37
+		u%k=9 v%k=37
+		a=3 b=1
+  in Jacobi: 3 37
+  in Jacobi: 1 3
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=448
+	u=7 v=37
+		v mod 8=5 mod 4 =1
+		u=37 v=7
+		u%k=37 v%k=7
+		a=5 b=1
+  in Jacobi: 5 7
+  in Jacobi: 2 5
+  returning -1
+  returning -1
+		d=1 t=-1
+		au+bv=192
+	u=3 v=7
+		v mod 8=7 mod 4 =3
+			flip3!
+		u=7 v=3
+		u%k=7 v%k=3
+		a=7 b=5
+  in Jacobi: 7 3
+  in Jacobi: 3 7
+  returning -1
+  returning 1
+		d=1 t=1
+		au+bv=64
+	u=1 v=3
+		v mod 8=3 mod 4 =3
+		u=3 v=1
+		u%k=3 v%k=1
+		a=1 b=-3
+  in Jacobi: 1 1
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=0
+Answer: 1
+Correct answer: 1
+Inputs: 43738293206 12976660479
+	u=43738293206 v=12976660479
+		v mod 8=7 mod 4 =3
+		u=21869146603 v=12976660479
+		u%k=43 v%k=63
+		a=3 b=1
+  in Jacobi: 1 4325553493
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+  in Jacobi: 1 3
+  returning 1
+		d=3 t=1
+		au+bv=26194700096
+	u=409292189 v=4325553493
+		v mod 8=5 mod 4 =1
+		u=4325553493 v=409292189
+		u%k=21 v%k=29
+		a=5 b=3
+  in Jacobi: 5 409292189
+  in Jacobi: 4 5
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=22855644032
+	u=357119438 v=409292189
+		v mod 8=5 mod 4 =1
+			flip2!
+		u=409292189 v=178559719
+		u%k=29 v%k=39
+		a=7 b=3
+  in Jacobi: 7 178559719
+  in Jacobi: 2 7
+  returning 1
+  returning -1
+		d=1 t=1
+		au+bv=3400724480
+	u=53136320 v=178559719
+		v mod 8=7 mod 4 =3
+			flip3!
+		u=178559719 v=830255
+		u%k=39 v%k=47
+		a=7 b=1
+  in Jacobi: 7 830255
+  in Jacobi: 6 7
+  returning -1
+  returning 1
+		d=1 t=-1
+		au+bv=1250748288
+	u=19542942 v=830255
+		v mod 8=7 mod 4 =3
+		u=9771471 v=830255
+		u%k=15 v%k=47
+		a=2 b=-2
+  in Jacobi: 2 830255
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=17882432
+	u=279413 v=830255
+		v mod 8=7 mod 4 =3
+		u=830255 v=279413
+		u%k=47 v%k=53
+		a=7 b=-5
+  in Jacobi: 7 279413
+  in Jacobi: 1 7
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=4414720
+	u=68980 v=279413
+		v mod 8=5 mod 4 =1
+		u=279413 v=17245
+		u%k=53 v%k=29
+		a=1 b=7
+  in Jacobi: 1 17245
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=400128
+	u=6252 v=17245
+		v mod 8=5 mod 4 =1
+		u=17245 v=1563
+		u%k=29 v%k=27
+		a=5 b=-3
+  in Jacobi: 5 1563
+  in Jacobi: 3 5
+  returning -1
+  returning -1
+		d=1 t=1
+		au+bv=81536
+	u=1274 v=1563
+		v mod 8=3 mod 4 =3
+			flip2!
+		u=1563 v=637
+		u%k=27 v%k=61
+		a=7 b=-1
+  in Jacobi: 1 91
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+  in Jacobi: 2 7
+  returning 1
+		d=7 t=-1
+		au+bv=1472
+	u=23 v=91
+		v mod 8=3 mod 4 =3
+			flip3!
+		u=91 v=23
+		u%k=27 v%k=23
+		a=2 b=6
+  in Jacobi: 2 23
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=320
+	u=5 v=23
+		v mod 8=7 mod 4 =3
+		u=23 v=5
+		u%k=23 v%k=5
+		a=3 b=-1
+  in Jacobi: 3 5
+  in Jacobi: 2 3
+  returning -1
+  returning -1
+		d=1 t=-1
+		au+bv=64
+	u=1 v=5
+		v mod 8=5 mod 4 =1
+		u=5 v=1
+		u%k=5 v%k=1
+		a=1 b=-5
+  in Jacobi: 1 1
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=0
+Answer: -1
+Correct answer: -1
+Inputs: 20222117148 34977165217
+	u=20222117148 v=34977165217
+		v mod 8=1 mod 4 =1
+		u=34977165217 v=5055529287
+		u%k=33 v%k=7
+		a=3 b=-5
+  in Jacobi: 1 1685176429
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+  in Jacobi: 1 3
+  returning 1
+		d=3 t=1
+		au+bv=26551283072
+	u=414863798 v=1685176429
+		v mod 8=5 mod 4 =1
+			flip2!
+		u=1685176429 v=207431899
+		u%k=45 v%k=27
+		a=3 b=-5
+  in Jacobi: 3 207431899
+  in Jacobi: 1 3
+  returning 1
+  returning -1
+		d=1 t=1
+		au+bv=4018369792
+	u=62787028 v=207431899
+		v mod 8=3 mod 4 =3
+		u=207431899 v=15696757
+		u%k=27 v%k=53
+		a=4 b=4
+  in Jacobi: 4 15696757
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=892514624
+	u=13945541 v=15696757
+		v mod 8=5 mod 4 =1
+		u=15696757 v=13945541
+		u%k=53 v%k=5
+		a=4 b=-4
+  in Jacobi: 4 13945541
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=7004864
+	u=109451 v=13945541
+		v mod 8=5 mod 4 =1
+		u=13945541 v=109451
+		u%k=5 v%k=11
+		a=4 b=4
+  in Jacobi: 4 109451
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=56219968
+	u=878437 v=109451
+		v mod 8=3 mod 4 =3
+		u=878437 v=109451
+		u%k=37 v%k=11
+		a=4 b=4
+  in Jacobi: 4 109451
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=3951552
+	u=61743 v=109451
+		v mod 8=3 mod 4 =3
+			flip3!
+		u=109451 v=61743
+		u%k=11 v%k=47
+		a=7 b=-3
+  in Jacobi: 7 61743
+  in Jacobi: 3 7
+  returning -1
+  returning 1
+		d=1 t=-1
+		au+bv=580928
+	u=9077 v=61743
+		v mod 8=7 mod 4 =3
+		u=61743 v=9077
+		u%k=47 v%k=53
+		a=7 b=-5
+  in Jacobi: 7 9077
+  in Jacobi: 5 7
+  returning -1
+  returning -1
+		d=1 t=1
+		au+bv=386816
+	u=6044 v=9077
+		v mod 8=5 mod 4 =1
+		u=9077 v=1511
+		u%k=53 v%k=39
+		a=1 b=-3
+  in Jacobi: 1 1511
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=4544
+	u=71 v=1511
+		v mod 8=7 mod 4 =3
+			flip3!
+		u=1511 v=71
+		u%k=39 v%k=7
+		a=2 b=-2
+  in Jacobi: 2 71
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=2880
+	u=45 v=71
+		v mod 8=7 mod 4 =3
+		u=71 v=45
+		u%k=7 v%k=45
+		a=1 b=-3
+  in Jacobi: 1 45
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=-64
+	u=-1 v=45
+		v mod 8=5 mod 4 =1
+		u=45 v=1
+		u%k=45 v%k=1
+		a=7 b=5
+  in Jacobi: 7 1
+  in Jacobi: 1 7
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=320
+	u=5 v=1
+		v mod 8=1 mod 4 =1
+		u=5 v=1
+		u%k=5 v%k=1
+		a=1 b=-5
+  in Jacobi: 1 1
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=0
+Answer: -1
+Correct answer: -1
+Inputs: 15097168186 44927508371
+	u=15097168186 v=44927508371
+		v mod 8=3 mod 4 =3
+			flip2!
+		u=44927508371 v=7548584093
+		u%k=19 v%k=29
+		a=4 b=4
+  in Jacobi: 4 7548584093
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=209904369856
+	u=3279755779 v=7548584093
+		v mod 8=5 mod 4 =1
+		u=7548584093 v=3279755779
+		u%k=29 v%k=3
+		a=2 b=2
+  in Jacobi: 2 3279755779
+  in Jacobi: 0 1
+  returning 1
+  returning -1
+		d=1 t=1
+		au+bv=21656679744
+	u=338385621 v=3279755779
+		v mod 8=3 mod 4 =3
+		u=3279755779 v=338385621
+		u%k=3 v%k=21
+		a=7 b=-1
+  in Jacobi: 1 48340803
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+  in Jacobi: 6 7
+  returning -1
+		d=7 t=-1
+		au+bv=3231414976
+	u=50490859 v=48340803
+		v mod 8=3 mod 4 =3
+		u=50490859 v=48340803
+		u%k=43 v%k=3
+		a=1 b=7
+  in Jacobi: 1 48340803
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=388876480
+	u=6076195 v=48340803
+		v mod 8=3 mod 4 =3
+			flip3!
+		u=48340803 v=6076195
+		u%k=3 v%k=35
+		a=2 b=-2
+  in Jacobi: 2 6076195
+  in Jacobi: 0 1
+  returning 1
+  returning -1
+		d=1 t=-1
+		au+bv=84529216
+	u=1320769 v=6076195
+		v mod 8=3 mod 4 =3
+		u=6076195 v=1320769
+		u%k=35 v%k=1
+		a=2 b=-6
+  in Jacobi: 2 1320769
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=4227776
+	u=66059 v=1320769
+		v mod 8=1 mod 4 =1
+		u=1320769 v=66059
+		u%k=1 v%k=11
+		a=2 b=-6
+  in Jacobi: 2 66059
+  in Jacobi: 0 1
+  returning 1
+  returning -1
+		d=1 t=1
+		au+bv=2245184
+	u=35081 v=66059
+		v mod 8=3 mod 4 =3
+		u=66059 v=35081
+		u%k=11 v%k=9
+		a=5 b=1
+  in Jacobi: 5 35081
+  in Jacobi: 1 5
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=365376
+	u=5709 v=35081
+		v mod 8=1 mod 4 =1
+		u=35081 v=5709
+		u%k=9 v%k=13
+		a=7 b=5
+  in Jacobi: 7 5709
+  in Jacobi: 4 7
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=274112
+	u=4283 v=5709
+		v mod 8=5 mod 4 =1
+		u=5709 v=4283
+		u%k=13 v%k=59
+		a=3 b=-5
+  in Jacobi: 3 4283
+  in Jacobi: 2 3
+  returning -1
+  returning 1
+		d=1 t=1
+		au+bv=-4288
+	u=-67 v=4283
+		v mod 8=3 mod 4 =3
+			flip1!
+			flip3!
+		u=4283 v=67
+		u%k=59 v%k=3
+		a=3 b=5
+  in Jacobi: 3 67
+  in Jacobi: 1 3
+  returning 1
+  returning -1
+		d=1 t=-1
+		au+bv=13184
+	u=206 v=67
+		v mod 8=3 mod 4 =3
+			flip2!
+		u=103 v=67
+		u%k=39 v%k=3
+		a=5 b=-1
+  in Jacobi: 5 67
+  in Jacobi: 2 5
+  returning -1
+  returning -1
+		d=1 t=-1
+		au+bv=448
+	u=7 v=67
+		v mod 8=3 mod 4 =3
+			flip3!
+		u=67 v=7
+		u%k=3 v%k=7
+		a=7 b=-3
+  in Jacobi: 1 1
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+  in Jacobi: 4 7
+  returning 1
+		d=7 t=1
+		au+bv=64
+	u=1 v=1
+		v mod 8=1 mod 4 =1
+		u=1 v=1
+		u%k=1 v%k=1
+		a=1 b=-1
+  in Jacobi: 1 1
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=0
+Answer: 1
+Correct answer: 1
+Inputs: 38207220720 53144285069
+	u=38207220720 v=53144285069
+		v mod 8=5 mod 4 =1
+		u=53144285069 v=2387951295
+		u%k=13 v%k=63
+		a=5 b=1
+  in Jacobi: 1 477590259
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+  in Jacobi: 4 5
+  returning 1
+		d=5 t=1
+		au+bv=53621875328
+	u=837841802 v=477590259
+		v mod 8=3 mod 4 =3
+			flip2!
+		u=477590259 v=418920901
+		u%k=51 v%k=5
+		a=3 b=-5
+  in Jacobi: 3 418920901
+  in Jacobi: 1 3
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=-661833728
+	u=-10341152 v=418920901
+		v mod 8=5 mod 4 =1
+			flip2!
+		u=418920901 v=323161
+		u%k=5 v%k=25
+		a=5 b=-1
+  in Jacobi: 5 323161
+  in Jacobi: 1 5
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=2094281344
+	u=32723146 v=323161
+		v mod 8=1 mod 4 =1
+		u=16361573 v=323161
+		u%k=37 v%k=25
+		a=7 b=5
+  in Jacobi: 7 323161
+  in Jacobi: 6 7
+  returning -1
+  returning -1
+		d=1 t=-1
+		au+bv=116146816
+	u=1814794 v=323161
+		v mod 8=1 mod 4 =1
+		u=907397 v=323161
+		u%k=5 v%k=25
+		a=5 b=-1
+  in Jacobi: 5 323161
+  in Jacobi: 1 5
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=4213824
+	u=65841 v=323161
+		v mod 8=1 mod 4 =1
+		u=323161 v=65841
+		u%k=25 v%k=49
+		a=3 b=5
+  in Jacobi: 1 21947
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+  in Jacobi: 1 3
+  returning 1
+		d=3 t=-1
+		au+bv=432896
+	u=6764 v=21947
+		v mod 8=3 mod 4 =3
+			flip3!
+		u=21947 v=1691
+		u%k=59 v%k=27
+		a=2 b=-2
+  in Jacobi: 2 1691
+  in Jacobi: 0 1
+  returning 1
+  returning -1
+		d=1 t=-1
+		au+bv=40512
+	u=633 v=1691
+		v mod 8=3 mod 4 =3
+		u=1691 v=633
+		u%k=27 v%k=57
+		a=5 b=1
+  in Jacobi: 5 633
+  in Jacobi: 3 5
+  returning -1
+  returning -1
+		d=1 t=1
+		au+bv=9088
+	u=142 v=633
+		v mod 8=1 mod 4 =1
+		u=633 v=71
+		u%k=57 v%k=7
+		a=1 b=1
+  in Jacobi: 1 71
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=1
+		au+bv=704
+	u=11 v=71
+		v mod 8=7 mod 4 =3
+			flip3!
+		u=71 v=11
+		u%k=7 v%k=11
+		a=6 b=2
+  in Jacobi: 6 11
+  in Jacobi: 2 3
+  returning -1
+  returning -1
+		d=1 t=1
+		au+bv=448
+	u=7 v=11
+		v mod 8=3 mod 4 =3
+			flip3!
+		u=11 v=7
+		u%k=11 v%k=7
+		a=2 b=6
+  in Jacobi: 2 7
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=64
+	u=1 v=7
+		v mod 8=7 mod 4 =3
+		u=7 v=1
+		u%k=7 v%k=1
+		a=1 b=-7
+  in Jacobi: 1 1
+  in Jacobi: 0 1
+  returning 1
+  returning 1
+		d=1 t=-1
+		au+bv=0
+Answer: -1
+Correct answer: -1
+RS Kary (5)	36	11	0.003
